@@ -288,11 +288,11 @@ nav,.pill,#fullscreen {font-family:var(--body);font-weight:600}
   .slide-illustration {max-height:24dvh}
 }
 
-/* Touch and narrow screens: use one document scroll area. Fixed-height slides
-   and mandatory snap can trap touch scrolling when content exceeds a viewport. */
+/* Touch and narrow screens: snap the document to each slide, while allowing
+   longer slides to grow beyond the viewport instead of creating nested scroll areas. */
 @media screen and (max-width:850px),screen and (hover:none) {
-  html{scroll-snap-type:none;scroll-behavior:auto}
-  .slide{height:auto;min-height:100vh;min-height:100svh;overflow:visible;scroll-snap-align:none;scroll-snap-stop:normal;padding-block:clamp(36px,6svh,64px) clamp(44px,7svh,76px)}
+  html{scroll-snap-type:y mandatory;scroll-behavior:auto}
+  .slide{height:auto;min-height:100vh;min-height:100svh;overflow:visible;scroll-snap-align:start;scroll-snap-stop:always;padding-block:clamp(36px,6svh,64px) clamp(44px,7svh,76px)}
   .slide>.wrap{flex:none;margin-block:auto}
   .hero{padding-top:0;padding-bottom:clamp(80px,11svh,104px)}
   .hero>.top{margin-block:0}
