@@ -149,7 +149,7 @@ nav,.pill,#fullscreen {font-family:var(--body);font-weight:600}
 #dagroute .route li:not(:last-child)::after {content:"";position:absolute;left:.8em;top:1.7em;bottom:-.05em;width:1px;background:#ffffff61}
 #dagroute .route li:nth-child(2) {--step:#943859}
 #dagroute .route li:nth-child(3) {--step:#dc5737}
-#dagroute .route li:nth-child(n+3)::before {color:var(--navy)}
+
 #dagroute .route li:nth-child(4) {--step:var(--light-orange)}
 #dagroute .route strong {color:var(--yellow);margin-bottom:.16em}
 .styles li {border-radius:10px;border-top:3px solid var(--purple);padding:clamp(13px,2.1vw,28px)}
@@ -509,8 +509,18 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 -->
-</head>
-<body><details id="slide-menu"><summary>Slides</summary><nav aria-label="All slides"><a href="#boven">1. Opening</a><a href="#check-in">2. Check-in</a><a href="#profiles">3. Start your profiles</a><a href="#personal-start">4. Set up · Personal</a><a href="#work-start">5. Set up · Professional</a><a href="#dagroute">6. Today’s plan</a><a href="#disc">7. Introverted vs. extraverted</a><a href="#disc-taak">8. Tasks vs. people</a><a href="#disc-assen">9. Four quadrants</a><a href="#disc-overleg">10. Four styles at work</a><a href="#voorspellen">11. Predict your scores</a><a href="#rapport">12. Read your DISC report</a><a href="#compare">13. Share and reflect</a><a href="#questions">14. Tell us more</a><a href="#kleur-herkennen">15. Your colour, amplified</a><a href="#amplified-debrief">16. Sound familiar?</a><a href="#bedrijfsuitje">17. The ultimate team outing</a><a href="#na-de-pitch">18. What would you add?</a><a href="#op-de-lijn">19. Four colours on the line</a><a href="#handleiding">20. Reflect · Personal</a><a href="#professional">21. Reflect · Professional</a><a href="#next">22. Two directions</a><a href="#oogst">23. Wrap-up</a></nav></details>
+<style>
+.slide .count>li{align-items:start;grid-template-columns:1.45em minmax(0,1fr);gap:.55em}
+.slide .count>li::before,#dagroute .route li::before{display:grid;place-items:center;box-sizing:border-box;font-family:var(--body);font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;font-weight:700;letter-spacing:0;line-height:1;color:white;border-radius:50%;padding-bottom:.045em}
+.slide .count>li::before{content:counter(step);width:1.85em;height:1.85em;font-size:.74em;background:var(--purple)}
+.dark .count>li::before{background:#b13c51}
+#dagroute .route li:nth-child(3)::before{padding-bottom:.11em}
+#questions .stack strong{display:block;color:var(--purple);font-weight:650;margin-bottom:.12em}
+#questions .stack li{padding:0 0 0 .85em;border-left:3px solid var(--yellow)}
+#questions .stack li+li{margin-top:1.25em}
+@media print{.slide .count>li::before,#dagroute .route li::before{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head>
+<body><details id="slide-menu"><summary>Slides</summary><nav aria-label="All slides"><a href="#boven">1. Opening</a><a href="#check-in">2. Check-in</a><a href="#profiles">3. Start your profiles</a><a href="#personal-start">4. Set up · Personal</a><a href="#work-start">5. Set up · Professional</a><a href="#dagroute">6. Today’s plan</a><a href="#disc">7. Introverted vs. extraverted</a><a href="#disc-taak">8. Tasks vs. people</a><a href="#disc-assen">9. Four quadrants</a><a href="#disc-overleg">10. Four styles at work</a><a href="#voorspellen">11. Predict your scores</a><a href="#rapport">12. Read your DISC report</a><a href="#compare">13. Share and reflect</a><a href="#questions">14. Reflections and questions</a><a href="#kleur-herkennen">15. Your colour, amplified</a><a href="#amplified-debrief">16. Sound familiar?</a><a href="#bedrijfsuitje">17. The ultimate team outing</a><a href="#na-de-pitch">18. What would you add?</a><a href="#op-de-lijn">19. Four colours on the line</a><a href="#handleiding">20. Reflect · Personal</a><a href="#professional">21. Reflect · Professional</a><a href="#next">22. Two directions</a><a href="#oogst">23. Wrap-up</a></nav></details>
 <main>
 
 
@@ -583,7 +593,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </section>
 <section class="slide dark" id="rapport" aria-labelledby="rapport-heading"><div class="wrap editorial"><div class="lead-in"><span class="kicker">On your own · 15 minutes</span><h2 id="rapport-heading"><span class="title-accent">Read</span> your DISC report</h2><p class="instruction">Keep these questions in mind as you read.</p></div><div class="slide-copy"><ol class="stack count"><li>What did you enjoy reading most?</li><li>What do you recognise most in yourself?</li><li>What surprised you?</li><li>What’s still unclear?</li></ol><p class="reminder">Capture your key insights and add them to your profiles.</p></div></div></section>
 <section class="slide dark" id="compare" aria-labelledby="compare-heading"><div class="wrap editorial"><div class="lead-in"><span class="kicker">Back in pairs</span><h2 id="compare-heading">Share and <span class="title-accent">reflect</span></h2><p class="instruction">Revisit your predictions with your partner.</p></div><div class="slide-copy"><ol class="stack count"><li>What did you recognise?</li><li>What surprised you?</li><li>What did you notice about each other?</li></ol></div></div></section>
-<section class="slide cream" id="questions" aria-labelledby="questions-heading"><div class="wrap editorial"><div class="lead-in"><span class="kicker">Whole group</span><h2 id="questions-heading">Tell us more</h2></div><div class="slide-copy"><ol class="stack count"><li>Highlights</li><li>Recognition</li><li>Surprises</li><li>Questions</li></ol></div></div></section>
+<section class="slide cream" id="questions" aria-labelledby="questions-heading"><div class="wrap editorial"><div class="lead-in"><span class="kicker">Whole group</span><h2 id="questions-heading">Reflections and <span class="title-accent">questions</span></h2><p class="instruction">Let’s talk about what you discovered.</p></div><div class="slide-copy"><ul class="stack"><li><strong>Share</strong>What stood out to you?</li><li><strong>Ask</strong>What would you like to understand better?</li></ul></div></div></section>
 <section class="slide dark editorial-night" id="kleur-herkennen" aria-labelledby="kleur-title">
     <div class="wrap split">
       <div>
